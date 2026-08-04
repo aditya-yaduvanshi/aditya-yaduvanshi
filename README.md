@@ -1,4 +1,4 @@
-# Hi, I'm Aditya Yaduvanshi 👋
+# Namaste, I'm Aditya Yaduvanshi 🙏
 
 ### Senior Full-Stack Product Engineer | Building AI-Powered Products
 
