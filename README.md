@@ -94,14 +94,8 @@ SvelteKit • FastAPI • TypeScript • OpenAI
 
 ---
 
-## 📈 GitHub Stats
-
-<!-- GitHub Readme Stats -->
-
----
-
 ## 📫 Let's Connect
 
-- LinkedIn
-- Portfolio
-- Email
+- [LinkedIn](https://linkedin.com/in/aditya-kamsan)
+- [Portfolio](https://adityayaduvanshi.vercel.app)
+- [Email](mailto:aditya.yaduvanshi.work@gmail.com)
