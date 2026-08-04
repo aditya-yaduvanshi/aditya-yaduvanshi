@@ -4,7 +4,7 @@
 
 I'm a Full-Stack Product Engineer with 4+ years of experience building scalable SaaS platforms, AI-powered applications and developer platforms.
 
-I enjoy turning ambiguous product ideas into production-ready software by owning the complete development lifecycle—from architecture and backend services to frontend experiences, cloud infrastructure and deployment.
+I enjoy turning ambiguous product ideas into production-ready software by owning the complete development lifecycle from architecture and backend services to frontend experiences, cloud infrastructure and deployment.
 
 Currently exploring:
 
